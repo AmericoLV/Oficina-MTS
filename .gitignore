@@ -1,0 +1,18 @@
+# Maven build output (classes, jar and generated Javadoc)
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+nbproject/
+nbactions.xml
+.settings/
+.classpath
+.project
+
+# Files the program writes when it runs
+extrato/*.txt
+notaFiscal/*.txt
+json/*.json
+!json/*Carregar.json
