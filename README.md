@@ -60,9 +60,6 @@ Servicos:
 Valor total: R$185,79
 ```
 
-## Limitações conhecidas
-
-- As senhas ficam em texto puro nos arquivos JSON. Uma versão para produção guardaria só o hash das senhas (por exemplo, com BCrypt) e usaria um banco de dados.
 - O `OficinaMecanica` percorre os requisitos da disciplina em uma ordem fixa, em vez de oferecer um menu livre.
 
 ## Equipe
